@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumina Gallery | Premium Photography Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">L</span>
+        <span class="logo-text">Lumina</span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#collections" class="nav-link">Collections</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Hero background" class="hero-img">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-subtitle animate-fade-up">Premium Photography Experience</p>
+      <h1 class="hero-title animate-fade-up delay-1"><span>Capturing Moments</span><br><span>That Last Forever</span></h1>
+      <p class="hero-description animate-fade-up delay-2">Discover breathtaking photography from talented artists around the world. Every frame tells a story waiting to be explored.</p>
+      <div class="hero-buttons animate-fade-up delay-3">
+        <a href="#gallery" class="btn btn-primary"><span class="btn-text">Explore Gallery</span><svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="#collections" class="btn btn-secondary"><span class="btn-text">View Collections</span></a>
+      </div>
+      <div class="hero-stats animate-fade-up delay-4">
+        <div class="hero-stat">
+          <span class="stat-number" data-count="15000">0</span>
+          <span class="stat-label">Photos</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-number" data-count="500">0</span>
+          <span class="stat-label">Artists</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-number" data-count="120">0</span>
+          <span class="stat-label">Countries</span>
+        </div>
+      </div>
+    </div>
+    <a href="#gallery" class="scroll-indicator">
+      <span class="scroll-text">Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </a>
+  </section>
+
+  <!-- Featured Gallery Section -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Explore</span>
+        <h2 class="section-title">Featured Gallery</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Curated selection of stunning photography across different categories</p>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="filter-container reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="travel">Travel</button>
+        <button class="filter-btn" data-filter="fashion">Fashion</button>
+        <button class="filter-btn" data-filter="events">Events</button>
+        <button class="filter-btn" data-filter="technology">Technology</button>
+      </div>
+
+      <!-- Masonry Gallery -->
+      <div class="masonry-gallery" id="masonryGallery">
+        <div class="gallery-item" data-category="nature">
+          <div class="gallery-card loading">
+            <img src="https://images.pexels.com/photos/1421907/pexels-photo-1421907.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mountain landscape" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h3>Mountain Majesty</h3>
+                <p>by Sarah Chen</p>
+              </div>
+              <button class="view-btn" data-img="https://images.pexels.com/photos/1421907/pexels-photo-1421907.jpeg?auto=compress&cs=tinysrgb&w=1920">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="travel">
+          <div class="gallery-card loading">
+            <img src="https://images.pexels.com/photos/2437299/pexels-photo-2437299.jpeg?auto=compress&cs=tinysrgb&w=800" alt="City nightscape" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h3>Urban Dreams</h3>
+                <p>by Marco Silva</p>
+              </div>
+              <button class="view-btn" data-img="https://images.pexels.com/photos/2437299/pexels-photo-2437299.jpeg?auto=compress&cs=tinysrgb&w=1920">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="fashion">
+          <div class="gallery-card loading">
+            <img src="https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Fashion portrait" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h3>Elegant Pose</h3>
+                <p>by Emma Watson</p>
+              </div>
+              <button class="view-btn" data-img="https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg?auto=compress&cs=tinysrgb&w=1920">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="nature">
+          <div class="gallery-card loading">
+            <img src="https://images.pexels.com/photos/1437629/pexels-photo-1437629.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Ocean waves" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h3>Ocean Serenity</h3>
+                <p>by James Miller</p>
+              </div>
+              <button class="view-btn" data-img="https://images.pexels.com/photos/1437629/pexels-photo-1437629.jpeg?auto=compress&cs=tinysrgb&w=1920">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="events">
+          <div class="gallery-card loading">
+            <img src="https://images.pexels.com/photos/1540406/pexels-photo-1540406.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Wedding ceremony" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h3>Wedding Vows</h3>
+                <p>by Lisa Park</p>
+              </div>
+              <button class="view-btn" data-img="https://images.pexels.com/photos/1540406/pexels-photo-1540406.jpeg?auto=compress&cs=tinysrgb&w=1920">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="technology">
+          <div class="gallery-card loading">
+            <img src="https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Tech gadgets" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h3>Digital Age</h3>
+                <p>by Alex Kim</p>
+              </div>
+              <button class="view-btn" data-img="https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg?auto=compress&cs=tinysrgb&w=1920">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="travel">
+          <div class="gallery-card loading">
+            <img src="https://images.pexels.com/photos/2387873/pexels-photo-2387873.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Desert dunes" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h3>Desert Whispers</h3>
+                <p>by Omar Ahmed</p>
+              </div>
+              <button class="view-btn" data-img="https://images.pexels.com/photos/2387873/pexels-photo-2387873.jpeg?auto=compress&cs=tinysrgb&w=1920">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="fashion">
+          <div class="gallery-card loading">
+            <img src="https://images.pexels.com/photos/2589652/pexels-photo-2589652.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Street fashion" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h3>Street Style</h3>
+                <p>by Nina Rodriguez</p>
+              </div>
+              <button class="view-btn" data-img="https://images.pexels.com/photos/2589652/pexels-photo-2589652.jpeg?auto=compress&cs=tinysrgb&w=1920">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="nature">
+          <div class="gallery-card loading">
+            <img src="https://images.pexels.com/photos/1287145/pexels-photo-1287145.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Forest path" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h3>Forest Journey</h3>
+                <p>by David Lee</p>
+              </div>
+              <button class="view-btn" data-img="https://images.pexels.com/photos/1287145/pexels-photo-1287145.jpeg?auto=compress&cs=tinysrgb&w=1920">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="events">
+          <div class="gallery-card loading">
+            <img src="https://images.pexels.com/photos/1190298/pexels-photo-1190298.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Music festival" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h3>Festival Nights</h3>
+                <p>by Mike Brown</p>
+              </div>
+              <button class="view-btn" data-img="https://images.pexels.com/photos/1190298/pexels-photo-1190298.jpeg?auto=compress&cs=tinysrgb&w=1920">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="technology">
+          <div class="gallery-card loading">
+            <img src="https://images.pexels.com/photos/2587599/pexels-photo-2587599.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Modern workspace" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h3>Creative Space</h3>
+                <p>by Tom Wilson</p>
+              </div>
+              <button class="view-btn" data-img="https://images.pexels.com/photos/2587599/pexels-photo-2587599.jpeg?auto=compress&cs=tinysrgb&w=1920">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="travel">
+          <div class="gallery-card loading">
+            <img src="https://images.pexels.com/photos/2422259/pexels-photo-2422259.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mountain village" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h3>Alpine Village</h3>
+                <p>by Hans Mueller</p>
+              </div>
+              <button class="view-btn" data-img="https://images.pexels.com/photos/2422259/pexels-photo-2422259.jpeg?auto=compress&cs=tinysrgb&w=1920">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-load-more reveal">
+        <button class="btn btn-outline" id="loadMoreBtn">Load More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Thumbnail Gallery -->
+  <section class="thumbnail-section" id="thumbnails">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Browse</span>
+        <h2 class="section-title">Quick Preview Gallery</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Click any thumbnail to view in stunning full-screen mode</p>
+      </div>
+
+      <div class="thumbnail-grid reveal" id="thumbnailGrid">
+        <div class="thumb-item">
+          <img src="https://images.pexels.com/photos/1170986/pexels-photo-1170986.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Aurora borealis" class="thumb-img" loading="lazy" data-full="https://images.pexels.com/photos/1170986/pexels-photo-1170986.jpeg?auto=compress&cs=tinysrgb&w=1920">
+          <div class="thumb-overlay"><span>View</span></div>
+        </div>
+        <div class="thumb-item">
+          <img src="https://images.pexels.com/photos/1658971/pexels-photo-1658971.jpeg?auto=compress&cs=tinysrgb&w=400" alt="City skyline" class="thumb-img" loading="lazy" data-full="https://images.pexels.com/photos/1658971/pexels-photo-1658971.jpeg?auto=compress&cs=tinysrgb&w=1920">
+          <div class="thumb-overlay"><span>View</span></div>
+        </div>
+        <div class="thumb-item">
+          <img src="https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Product shoot" class="thumb-img" loading="lazy" data-full="https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg?auto=compress&cs=tinysrgb&w=1920">
+          <div class="thumb-overlay"><span>View</span></div>
+        </div>
+        <div class="thumb-item">
+          <img src="https://images.pexels.com/photos/2102416/pexels-photo-2102416.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Mountain peak" class="thumb-img" loading="lazy" data-full="https://images.pexels.com/photos/2102416/pexels-photo-2102416.jpeg?auto=compress&cs=tinysrgb&w=1920">
+          <div class="thumb-overlay"><span>View</span></div>
+        </div>
+        <div class="thumb-item">
+          <img src="https://images.pexels.com/photos/1545743/pexels-photo-1545743.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Autumn leaves" class="thumb-img" loading="lazy" data-full="https://images.pexels.com/photos/1545743/pexels-photo-1545743.jpeg?auto=compress&cs=tinysrgb&w=1920">
+          <div class="thumb-overlay"><span>View</span></div>
+        </div>
+        <div class="thumb-item">
+          <img src="https://images.pexels.com/photos/1167355/pexels-photo-1167355.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Coffee shop" class="thumb-img" loading="lazy" data-full="https://images.pexels.com/photos/1167355/pexels-photo-1167355.jpeg?auto=compress&cs=tinysrgb&w=1920">
+          <div class="thumb-overlay"><span>View</span></div>
+        </div>
+        <div class="thumb-item">
+          <img src="https://images.pexels.com/photos/206355/pexels-photo-206355.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Lion portrait" class="thumb-img" loading="lazy" data-full="https://images.pexels.com/photos/206355/pexels-photo-206355.jpeg?auto=compress&cs=tinysrgb&w=1920">
+          <div class="thumb-overlay"><span>View</span></div>
+        </div>
+        <div class="thumb-item">
+          <img src="https://images.pexels.com/photos/1469856/pexels-photo-1469856.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Beach sunset" class="thumb-img" loading="lazy" data-full="https://images.pexels.com/photos/1469856/pexels-photo-1469856.jpeg?auto=compress&cs=tinysrgb&w=1920">
+          <div class="thumb-overlay"><span>View</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Automatic Slideshow Section -->
+  <section class="slideshow-section" id="slideshow">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Featured</span>
+        <h2 class="section-title">Editor's Choice</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Our top picks, automatically cycling through stunning moments</p>
+      </div>
+
+      <div class="slideshow-container reveal">
+        <div class="slideshow-wrapper" id="slideshowWrapper">
+          <div class="slide active">
+            <img src="https://images.pexels.com/photos/1474115/pexels-photo-1474115.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Lake reflection">
+            <div class="slide-caption">
+              <h3>The Calm Lake</h3>
+              <p>A peaceful morning at Lake Bled, Slovenia</p>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="https://images.pexels.com/photos/1525041/pexels-photo-1525041.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Waterfall">
+            <div class="slide-caption">
+              <h3>Cascading Falls</h3>
+              <p>Nature's power in its most beautiful form</p>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="https://images.pexels.com/photos/414630/pexels-photo-414630.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Night bridge">
+            <div class="slide-caption">
+              <h3>Illuminated Crossing</h3>
+              <p>Modern architecture meets night lights</p>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="https://images.pexels.com/photos/1629781/pexels-photo-1629781.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Flower field">
+            <div class="slide-caption">
+              <h3>Field of Dreams</h3>
+              <p>Endless lavender fields in Provence</p>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="https://images.pexels.com/photos/34950/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=1600" alt="Sunrise mountains">
+            <div class="slide-caption">
+              <h3>Golden Horizon</h3>
+              <p>First light over the mountain range</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="slide-nav prev" id="slidePrev">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </button>
+        <button class="slide-nav next" id="slideNext">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+
+        <div class="slide-indicators" id="slideIndicators">
+          <button class="indicator active" data-index="0"></button>
+          <button class="indicator" data-index="1"></button>
+          <button class="indicator" data-index="2"></button>
+          <button class="indicator" data-index="3"></button>
+          <button class="indicator" data-index="4"></button>
+        </div>
+
+        <div class="slideshow-progress">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Collections -->
+  <section class="collections-section" id="collections">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Curated</span>
+        <h2 class="section-title">Featured Collections</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Thematic galleries handpicked by our editorial team</p>
+      </div>
+
+      <div class="collections-grid reveal">
+        <article class="collection-card large">
+          <img src="https://images.pexels.com/photos/1631676/pexels-photo-1631676.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Urban collection" class="collection-img">
+          <div class="collection-content glass-card">
+            <span class="collection-count">48 Photos</span>
+            <h3>Urban Landscapes</h3>
+            <p>Exploring the concrete jungles and architectural marvels of modern cities</p>
+            <a href="#" class="collection-link">View Collection</a>
+          </div>
+        </article>
+        <article class="collection-card">
+          <img src="https://images.pexels.com/photos/1006965/pexels-photo-1006965.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Wildlife collection" class="collection-img">
+          <div class="collection-content glass-card">
+            <span class="collection-count">36 Photos</span>
+            <h3>Wildlife Safari</h3>
+            <p>Capturing nature's magnificent creatures</p>
+            <a href="#" class="collection-link">View Collection</a>
+          </div>
+        </article>
+        <article class="collection-card">
+          <img src="https://images.pexels.com/photos/1450360/pexels-photo-1450360.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Portrait collection" class="collection-img">
+          <div class="collection-content glass-card">
+            <span class="collection-count">52 Photos</span>
+            <h3>Human Stories</h3>
+            <p>Intimate portraits that tell tales</p>
+            <a href="#" class="collection-link">View Collection</a>
+          </div>
+        </article>
+        <article class="collection-card">
+          <img src="https://images.pexels.com/photos/1684151/pexels-photo-1684151.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Abstract collection" class="collection-img">
+          <div class="collection-content glass-card">
+            <span class="collection-count">28 Photos</span>
+            <h3>Abstract Art</h3>
+            <p>Where photography meets art</p>
+            <a href="#" class="collection-link">View Collection</a>
+          </div>
+        </article>
+        <article class="collection-card">
+          <img src="https://images.pexels.com/photos/1114897/pexels-photo-1114897.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Minimalist collection" class="collection-img">
+          <div class="collection-content glass-card">
+            <span class="collection-count">42 Photos</span>
+            <h3>Minimalist</h3>
+            <p>Beauty in simplicity</p>
+            <a href="#" class="collection-link">View Collection</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Section -->
+  <section class="stats-section" id="about">
+    <div class="stats-bg">
+      <img src="https://images.pexels.com/photos/2559941/pexels-photo-2559941.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Stats background">
+      <div class="stats-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="section-header light reveal">
+        <span class="section-tag">Our Impact</span>
+        <h2 class="section-title">Numbers That Speak</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">A testament to our growing community of photography enthusiasts</p>
+      </div>
+
+      <div class="stats-grid reveal">
+        <div class="stat-card glass-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+              <circle cx="12" cy="13" r="4"/>
+            </svg>
+          </div>
+          <span class="stat-value" data-count="25000">0</span>
+          <span class="stat-text">Total Photos</span>
+        </div>
+        <div class="stat-card glass-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+          </div>
+          <span class="stat-value" data-count="320">0</span>
+          <span class="stat-text">Albums Created</span>
+        </div>
+        <div class="stat-card glass-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7,10 12,15 17,10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+          </div>
+          <span class="stat-value" data-count="18000">0</span>
+          <span class="stat-text">Downloads</span>
+        </div>
+        <div class="stat-card glass-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <span class="stat-value" data-count="850">0</span>
+          <span class="stat-text">Client Projects</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Hear from the photographers and brands who trust us</p>
+      </div>
+
+      <div class="testimonials-slider reveal" id="testimonialsSlider">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote>"Lumina has completely transformed how I showcase my work. The platform is intuitive, beautiful, and my clients love the presentation quality."</blockquote>
+            <div class="testimonial-author">
+              <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Client photo">
+              <div>
+                <strong>Michael Torres</strong>
+                <span>Professional Photographer</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote>"The filtering and organization tools are exceptional. I manage over 5000 images and finding the right shot takes seconds instead of hours."</blockquote>
+            <div class="testimonial-author">
+              <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Client photo">
+              <div>
+                <strong>Sarah Mitchell</strong>
+                <span>Travel Blogger</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote>"Our brand's visual identity has been elevated since switching to Lumina. The lightbox feature alone has improved our client presentations significantly."</blockquote>
+            <div class="testimonial-author">
+              <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Client photo">
+              <div>
+                <strong>James Anderson</strong>
+                <span>Creative Director</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote>"Fast loading, beautiful animations, and the slideshow feature is perfect for my portfolio presentations. Highly recommended for all creatives!"</blockquote>
+            <div class="testimonial-author">
+              <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Client photo">
+              <div>
+                <strong>Emily Chen</strong>
+                <span>Fashion Photographer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-nav">
+          <button class="test-prev" id="testPrev">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M15 18l-6-6 6-6"/>
+            </svg>
+          </button>
+          <button class="test-next" id="testNext">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 18l6-6-6-6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">Let's Create Something Beautiful</h2>
+          <div class="section-divider" style="margin-left: 0;"></div>
+          <p>Have a project in mind? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Email Us</strong>
+                <p>hello@luminagallery.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Visit Us</strong>
+                <p>123 Creative Avenue, New York, NY</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Call Us</strong>
+                <p>+1 (555) 123-4567</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M8 12c0-3 2-5 4.5-5s4 1.5 4 3.5-1 3-2.5 3-2-1.5-1.5-3"/>
+                <path d="M10 15l-1 5"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-container reveal">
+          <form class="contact-form glass-card" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <span class="logo-icon">L</span>
+            <span class="logo-text">Lumina</span>
+          </a>
+          <p>Capturing and sharing the world's most stunning moments through the lens of talented photographers.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="#gallery">Nature</a></li>
+            <li><a href="#gallery">Travel</a></li>
+            <li><a href="#gallery">Fashion</a></li>
+            <li><a href="#gallery">Events</a></li>
+            <li><a href="#gallery">Technology</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Licensing</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Lumina Gallery. All rights reserved.</p>
+        <p>Designed with passion for photographers worldwide.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <img src="" alt="" class="lightbox-img" id="lightboxImg">
+      <button class="lightbox-close" id="lightboxClose">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <button class="lightbox-nav prev" id="lightboxPrev">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M15 18l-6-6 6-6"/>
+        </svg>
+      </button>
+      <button class="lightbox-nav next" id="lightboxNext">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 18l6-6-6-6"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Loading Overlay -->
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loader">
+      <div class="loader-ring"></div>
+      <span class="loader-text">Loading</span>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
